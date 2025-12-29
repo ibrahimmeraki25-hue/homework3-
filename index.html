@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FC Barcelona Home Jersey 2024/2025 - Product Details</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="brand">
+                <img src="assets/images/barcelona-logo.jpg.jpg" alt="FC Barcelona Logo" class="brand-logo">
+                <span class="brand-text">FC Barcelona</span>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Dark / Light Mode Button -->
+            <button id="themeToggle" class="theme-toggle">
+                🌙
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">FC Barcelona Home Jersey 2024/2025</h1>
+                    <p class="hero-description">Official home jersey designed for true Barcelona fans.</p>
+                    <button class="cta-button hero-cta" id="buyButtonHero">Add to Cart</button>
+                </div>
+
+                <div class="hero-image-container">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/images/shirt-1.webp.webp" alt="FC Barcelona Home Jersey" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Features -->
+    <section class="features" id="features">
+        <div class="container">
+
+            <!-- Toggle Features Button -->
+            <button id="toggleFeatures" class="toggle-btn">
+                إخفاء المميزات
+            </button>
+
+            <div class="features-grid" id="featuresSection">
+                <div class="feature-card">
+                    <h3 class="feature-title">Breathable Fabric</h3>
+                    <p class="feature-description">Fabric allows airflow to keep you cool and comfortable.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title">Official Club Design</h3>
+                    <p class="feature-description">Authentic FC Barcelona colors and crest.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title">Comfort Fit</h3>
+                    <p class="feature-description">Designed for daily wear and match days.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title">High Quality Material</h3>
+                    <p class="feature-description">Durable fabric suitable for long-term use.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details -->
+    <section class="details">
+        <div class="container">
+            <h2 class="section-title">Product Details</h2>
+            <p class="details-description">
+                This FC Barcelona home t-shirt is made for fans who want comfort and style while supporting their team.
+            </p>
+            <ul class="specifications-list">
+                <li><strong>Material:</strong> 100% Polyester</li>
+                <li><strong>Fit:</strong> Regular fit</li>
+                <li><strong>Available sizes:</strong> S, M, L, XL</li>
+                <li><strong>Color:</strong> Red and Blue</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-scroll-container" id="galleryScrollContainer">
+                <div class="gallery-images-wrapper">
+                    <div class="gallery-item">
+                        <img src="assets/images/shirt-1.webp.webp" class="gallery-image">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/shirt-2.webp.webp" class="gallery-image">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/shirt-3.webp.webp" class="gallery-image">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/shirt-4.jpg.jpg" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing">
+        <div class="container">
+            <div class="pricing-content">
+                <p class="price">30 JOD</p>
+
+                <div class="pricing-buttons">
+                    <!-- JS CTA Button -->
+                    <button class="cta-button pricing-cta" id="ctaButton">
+                        <span class="button-text">اضف الى السلة</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">FC Barcelona Store</div>
+                <div class="footer-copyright">
+                    © 2025 FC Barcelona
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#returns">Returns</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Purchase Modal (unchanged) -->
+    <div class="purchase-modal" id="purchaseModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2 class="modal-title">تخصيص القميص</h2>
+
+            <div class="modal-image">
+                <img src="assets/images/shirt-1.webp.webp" id="modalShirtImage">
+            </div>
+
+            <form class="purchase-form" id="purchaseForm">
+                <div class="form-group">
+                    <label for="jerseyNumber">رقم القميص:</label>
+                    <input type="number" id="jerseyNumber" min="1" max="99" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="playerName">اسم اللاعب:</label>
+                    <input type="text" id="playerName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">الكمية:</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                </div>
+
+                <button type="submit" class="submit-button">
+                    تأكيد الطلب
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
